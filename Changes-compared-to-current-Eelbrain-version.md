@@ -1,6 +1,10 @@
-## Installization
+## Installation
 
-    pip install https://github.com/zhangwenchili/Eelbrain/archive/feat-load_evoked.zip
+Follow instructions for installing from a [GitHub branch](https://github.com/Eelbrain/Eelbrain/wiki/Installing#a-branch-from-github), but using the BIDS branch:
+
+    $ curl -O https://raw.githubusercontent.com/zhangwenchili/Eelbrain/refs/heads/feat-load_evoked/env-dev.yml
+    $ mamba env create --file=env-dev.yml
+    $ pip install https://github.com/zhangwenchili/Eelbrain/archive/feat-load_evoked.zip
 
 For more details: https://github.com/Eelbrain/Eelbrain/wiki/Installing#a-branch-from-github
 
