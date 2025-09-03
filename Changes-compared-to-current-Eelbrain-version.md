@@ -42,7 +42,8 @@ For more details: https://bids-specification.readthedocs.io/en/stable/appendices
     result output files                     /results
     plot files                              /result plots
 
-## MneExperiment state parameters
+## MneExperiment changes
 
-1. Deprecated: [session](https://eelbrain.readthedocs.io/en/stable/experiment.html#session), [visit](https://eelbrain.readthedocs.io/en/stable/experiment.html#visit) and recording
-2. New: ignore_entities to exclude some files, e.g. `ignore_entities = { 'ignore_runs': ('2', '3'), 'ignore_sessions': 'mri' }`
+1. Removed attributes: [session](https://eelbrain.readthedocs.io/en/stable/experiment.html#session), [visit](https://eelbrain.readthedocs.io/en/stable/experiment.html#visit) 
+2. Removed state entry `recording`
+3. New attribute: ignore_entities to exclude some files, e.g. `ignore_entities = { 'ignore_runs': ('2', '3'), 'ignore_sessions': 'mri' }`
