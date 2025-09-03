@@ -1,6 +1,6 @@
 ## Installization
 
-    pip install https://github.com/zhangwenchili/Eelbrain/tree/feat-load_evoked.zip
+    pip install https://github.com/zhangwenchili/Eelbrain/archive/feat-load_evoked.zip
 
 For more details: https://github.com/Eelbrain/Eelbrain/wiki/Installing#a-branch-from-github
 
